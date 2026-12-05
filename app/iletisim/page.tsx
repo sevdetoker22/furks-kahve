@@ -76,7 +76,7 @@ export default function ContactPage() {
           <div className="relative min-h-68 overflow-hidden rounded-2xl border border-espresso/10 bg-[#e6dfd0] shadow-[0_12px_36px_rgba(43,29,20,0.06)] sm:min-h-80 lg:min-h-100">
             <iframe
               title="Furks Kahve Moda konumu"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=29.0146%2C40.9759%2C29.0346%2C40.9879&layer=mapnik&marker=40.9819%2C29.0246"
+              src="https://www.google.com/maps?q=Cafera%C4%9Fa%20Mahallesi%2C%20Kavurma%20Sokak%20No%3A%2012%2FA%2C%20Moda%2C%20Kad%C4%B1k%C3%B6y%2C%20%C4%B0stanbul&output=embed"
               className="absolute inset-0 h-full w-full border-0"
               loading="eager"
               referrerPolicy="no-referrer-when-downgrade"
@@ -98,7 +98,7 @@ export default function ContactPage() {
             </address>
 
             <a
-              href="https://www.openstreetmap.org/?mlat=40.9819&mlon=29.0246#map=17/40.9819/29.0246"
+              href="https://www.google.com/maps/search/?api=1&query=Cafera%C4%9Fa%20Mahallesi%2C%20Kavurma%20Sokak%20No%3A%2012%2FA%2C%20Moda%2C%20Kad%C4%B1k%C3%B6y%2C%20%C4%B0stanbul"
               target="_blank"
               rel="noreferrer"
               className="mt-4 inline-flex min-h-11 items-center justify-center gap-3 rounded-full bg-roast px-5 py-2.5 text-[13px] font-semibold text-white transition-colors hover:bg-roast-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream"
