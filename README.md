@@ -35,3 +35,20 @@ aşamalarında bu dosyaya eklenecek.
 
 Ana sayfadaki kavurma atölyesi ve öne çıkan kahve görselleri bu proje için
 OpenAI ImageGen ile özgün olarak üretildi.
+
+## Proje kararları
+
+- Hazır kahve görselleri bulunmadığı için ürün görselleri OpenAI ImageGen ile
+  özgün olarak üretildi ve `public/images/coffees` klasöründe saklandı.
+- İletişim sayfasında statik harita görseli yerine Google Maps gömülü haritası
+  kullanıldı. Böylece kullanıcı konumu inceleyebilir ve yol tarifi alabilir.
+- Toptan satış formunda, kullanıcının KVKK metnini okuyup bilgilendirildiğini
+  belirten zorunlu bir onay kutusu bulunur. Onay hem form gönderiminde kontrol
+  edilir hem de `wholesale_requests` tablosundaki `kvkk_accepted` alanına
+  kaydedilir.
+- Fiyatlar Türkçe kullanıcı deneyimi için tutarlı biçimde `420 ₺` formatında
+  gösterilir.
+- Tükenen kahveler listede kalır ve “Tükendi” etiketiyle gösterilir. Kahve
+  asistanı ise yalnızca stokta olan kahveleri önerir.
+- Toptan satış ve iletişim amaçları farklı olduğu için ayrı sayfalar olarak
+  tasarlanmıştır: `/toptan` ve `/iletisim`.
